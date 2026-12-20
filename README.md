@@ -1,189 +1,259 @@
-<div align="center">
+<!-- ================= HEADER ================= -->
 
-# SATWIK SRIVASTAVA
+<h1 align="center">Hi 👋, I'm Satwik Srivastava</h1>
 
-### Data Analyst | Data Science | Machine Learning
+<h3 align="center">
+Data Analyst | Data Science | Machine Learning
+</h3>
 
-**Turning Data into Insights, and Insights into Impact.**
+<h3 align="center">
+Turning Data into Insights, and Insights into Impact. 🚀
+</h3>
 
-<p>
-  <a href="https://github.com/satwik-1256">
-    <img src="https://img.shields.io/badge/PORTFOLIO-GITHUB_PROFILE-24292F?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/satwik-srivastava-89a48b371">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Passionate+Data+Analyst;Exploring+Data+Science+%26+Machine+Learning;Building+Data-Driven+Solutions;Transforming+Data+into+Insights" alt="Typing SVG" />
 </p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=satwik-1256&label=PROFILE+VIEWS&color=0A66C2&style=for-the-badge">
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=satwik-1256&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
 
-</div>
-
----
+<!-- ================= ABOUT ME ================= -->
 
 ## 👨‍💻 About Me
 
-I am a Data Analytics and Machine Learning professional passionate about transforming complex datasets into meaningful insights and developing data-driven solutions.
+- 📊 Passionate about **Data Analytics, Data Science, and Machine Learning**.
+- 🐍 Experienced in working with Python and its data science ecosystem.
+- 📈 Interested in transforming complex datasets into meaningful business insights.
+- 🤖 Exploring predictive analytics, machine learning, and forecasting techniques.
+- 📊 Building interactive dashboards and data-driven applications.
+- 💡 Focused on continuous learning and developing practical analytical solutions.
+- 🌱 Always exploring new technologies and improving my technical skills.
 
-- 📊 Interested in Data Analytics, Data Science and Business Intelligence.
-- 🐍 Working with Python, SQL and data analysis libraries.
-- 🤖 Exploring Machine Learning and Predictive Analytics.
-- 📈 Experienced in developing interactive analytical dashboards.
-- 🔍 Interested in statistical analysis and time-series forecasting.
-- 🚀 Continuously building projects and expanding my technical knowledge.
+<!-- ================= TECH STACK ================= -->
 
----
-
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Technologies
 
 ### Programming Languages
-
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
 ### Data Analysis & Visualization
-
 <p>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge">
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge">
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black">
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white">
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white">
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
 </p>
 
-### Machine Learning & Statistics
-
+### Business Intelligence & Machine Learning
 <p>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
-<img src="https://img.shields.io/badge/Statsmodels-4051B5?style=for-the-badge">
-<img src="https://img.shields.io/badge/ARIMA-2C5282?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Statsmodels-4051B5?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge"/>
 </p>
 
 ### Tools & Platforms
-
 <p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
-<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black">
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
----
+<!-- ================= PROJECTS ================= -->
 
 ## 🚀 Featured Projects
 
-### 01. Real-Time Ferry Ticket Sales & Redemption Analytics
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**261K+ Transactions | Business Intelligence | Interactive Dashboard**
+<h3 align="center">⛴️ Ferry Ticket Analytics</h3>
 
-Developed an interactive Streamlit dashboard to analyse ferry ticket sales, redemption patterns, operational trends and business KPIs.
+<p align="center">
+Real-Time Ferry Ticket Sales & Redemption Analytics – Toronto Island Park
+</p>
 
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly, Streamlit.
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white"/>
+</p>
 
----
+<p align="center">
+<a href="https://github.com/satwik-1256/Real-Time-Ferry-Ticket-Sales-and-Redemption-Analytics">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
-### 02. HHS Care Load Predictive Forecasting Dashboard
+</td>
 
-**Predictive Analytics | Machine Learning | Time-Series Forecasting**
+<td width="50%" valign="top">
 
-Built an interactive forecasting dashboard using multiple forecasting and machine learning approaches for operational and KPI analysis.
+<h3 align="center">📈 Predictive Forecasting</h3>
 
-**Technologies:** Python, Pandas, Scikit-learn, Statsmodels, Streamlit.
+<p align="center">
+HHS Care Load Predictive Forecasting Dashboard
+</p>
 
----
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Statsmodels-4051B5?style=flat-square"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+</p>
 
-### 03. EduPro Instructor Performance & Course Quality Analytics
+<p align="center">
+<a href="https://github.com/satwik-1256/Predictive_Forecasting_Project">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
-**Dashboard Development | KPI Analysis | Business Intelligence**
+</td>
+</tr>
 
-Developed an interactive dashboard to evaluate instructor performance, course quality, enrollment trends and key performance indicators.
+<tr>
+<td width="50%" valign="top">
 
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Streamlit.
+<h3 align="center">🎓 EduPro Analytics</h3>
 
----
+<p align="center">
+Instructor Performance & Course Quality Analytics Dashboard
+</p>
 
-### 04. Customer Churn Prediction Using Machine Learning
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+</p>
 
-**Predictive Modeling | Customer Analytics**
+<p align="center">
+<a href="https://github.com/satwik-1256/EduPro-Instructor-Performance-Analytics">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
-Developed a machine learning model to identify customers at risk of churn through data preprocessing, feature analysis and model evaluation.
+</td>
 
-**Technologies:** Python, Pandas, NumPy, Scikit-learn.
+<td width="50%" valign="top">
 
----
+<h3 align="center">🤖 Customer Churn Prediction</h3>
 
-### 05. Bank Marketing Data Analysis
+<p align="center">
+Customer Churn Prediction Using Machine Learning
+</p>
 
-**Exploratory Data Analysis | Customer Behaviour Analytics**
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+</p>
 
-Analysed banking campaign datasets to understand customer behaviour, campaign effectiveness and subscription trends.
+<p align="center">
+<a href="https://github.com/satwik-1256/Customer-Churn-Prediction-Using-Machine-Learning">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
-**Technologies:** Python, Excel, Pandas, NumPy, Matplotlib, Seaborn.
+</td>
+</tr>
 
----
+<tr>
+<td colspan="2" valign="top">
 
-## 📚 Currently Learning
+<h3 align="center">🏦 Bank Marketing Campaign Analytics</h3>
 
+<p align="center">
+Exploratory Data Analysis and Business Insights Using Python
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data_Analytics-0078D4?style=flat-square"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/satwik-1256/Bank-Marketing-Campaign-Analytics-using-Python">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<!-- ================= CURRENT LEARNING ================= -->
+
+## 📚 Currently Exploring
+
+- Advanced Machine Learning Algorithms
+- Predictive Analytics & Time-Series Forecasting
 - Advanced SQL & Database Management
-- Statistics for Data Science
-- Machine Learning Algorithms
-- Predictive Analytics
-- Business Intelligence
-- Advanced Data Visualization
+- Business Intelligence & Data Visualization
+- AI-Driven Data Analytics Solutions
 
----
+<!-- ================= GITHUB STATISTICS ================= -->
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=satwik-1256&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=satwik-1256&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=satwik-1256&show_icons=true&theme=default&hide_border=true&include_all_commits=true&rank_icon=github"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=satwik-1256&layout=compact&theme=default&hide_border=true"/>
-
-</div>
-
----
+<!-- ================= CONTRIBUTION GRAPH ================= -->
 
 ## 📈 Contribution Activity
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=satwik-1256&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph"/>
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=satwik-1256&theme=minimal&hide_border=true&area=true"/>
+<!-- ================= CONNECT ================= -->
 
-</div>
+## 🤝 Connect With Me
 
----
+<p align="center">
 
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/satwik-srivastava-89a48b371">
-<img src="https://img.shields.io/badge/LinkedIn-Satwik_Srivastava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+<a href="https://www.linkedin.com/in/satwik-srivastava-89a48b371" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://github.com/satwik-1256">
-<img src="https://img.shields.io/badge/GitHub-satwik--1256-181717?style=for-the-badge&logo=github&logoColor=white">
+<a href="https://github.com/satwik-1256" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/im_satwik_srivastava_official_/" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 <a href="mailto:hksriv2@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<br><br>
+</p>
 
-**Thanks for visiting my GitHub profile!**
+<!-- ================= FOOTER ================= -->
 
-*Let's connect, collaborate and build something impactful.*
+<h3 align="center">
+💡 "Great insights begin with great questions and meaningful data."
+</h3>
 
-</div>
+<p align="center">
+⭐ Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.
+</p>
+
+<p align="center">
+  <b>Let's connect, collaborate, and build something impactful! 🚀</b>
+</p>
