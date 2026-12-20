@@ -1,6 +1,6 @@
-<!-- ====================================================== -->
-<!--                    PROFILE HEADER                      -->
-<!-- ====================================================== -->
+<!-- ================================================== -->
+<!--                    PROFILE HEADER                  -->
+<!-- ================================================== -->
 
 <h1 align="center">Hi 👋, I'm Satwik Srivastava</h1>
 
@@ -16,9 +16,9 @@ Turning Data into Insights, and Insights into Impact. 🚀
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Passionate+Data+Analyst;Exploring+Data+Science+%26+Machine+Learning;Building+Data-Driven+Solutions;Transforming+Data+into+Insights" alt="Typing SVG"/>
 </p>
 
-<!-- ====================================================== -->
-<!--                       ABOUT ME                         -->
-<!-- ====================================================== -->
+<!-- ================================================== -->
+<!--                       ABOUT ME                     -->
+<!-- ================================================== -->
 
 ## 👨‍💻 About Me
 
@@ -30,9 +30,9 @@ Turning Data into Insights, and Insights into Impact. 🚀
 - 💡 Interested in solving real-world business problems through data.
 - 🌱 Continuously learning new technologies and strengthening my analytical skills.
 
-<!-- ====================================================== -->
-<!--                    TECHNICAL SKILLS                    -->
-<!-- ====================================================== -->
+<!-- ================================================== -->
+<!--                  TECHNICAL SKILLS                  -->
+<!-- ================================================== -->
 
 ## 🛠️ Technical Skills & Technologies
 
@@ -118,9 +118,9 @@ Turning Data into Insights, and Insights into Impact. 🚀
 <img src="https://img.shields.io/badge/Team_Management-FF8C00?style=for-the-badge"/>
 </p>
 
-<!-- ====================================================== -->
-<!--                   FEATURED PROJECTS                    -->
-<!-- ====================================================== -->
+<!-- ================================================== -->
+<!--                  FEATURED PROJECTS                 -->
+<!-- ================================================== -->
 
 ## 🚀 Featured Projects
 
@@ -269,9 +269,9 @@ Customer Behavior Analysis & Predictive Modeling
 </tr>
 </table>
 
-<!-- ====================================================== -->
-<!--                   CURRENT LEARNING                     -->
-<!-- ====================================================== -->
+<!-- ================================================== -->
+<!--                  CURRENT LEARNING                  -->
+<!-- ================================================== -->
 
 ## 📚 Currently Exploring
 
@@ -282,20 +282,21 @@ Customer Behavior Analysis & Predictive Modeling
 - AI-Driven Data Analytics Solutions
 - Advanced Statistical Analysis
 
-<!-- ====================================================== -->
-<!--                    GITHUB STATISTICS                   -->
-<!-- ====================================================== -->
+<!-- ================================================== -->
+<!--                  GITHUB STATISTICS                 -->
+<!-- ================================================== -->
 
 ## 📊 GitHub Statistics
 
 <p align="center">
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=satwik-1256&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
+
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=satwik-1256&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </p>
 
-<!-- ====================================================== -->
-<!--                  CONTRIBUTION ACTIVITY                 -->
-<!-- ====================================================== -->
+<!-- ================================================== -->
+<!--                CONTRIBUTION ACTIVITY              -->
+<!-- ================================================== -->
 
 ## 📈 GitHub Contribution Activity
 
@@ -315,9 +316,9 @@ width="100%"
 />
 </p>
 
-<!-- ====================================================== -->
-<!--                     CONNECT WITH ME                    -->
-<!-- ====================================================== -->
+<!-- ================================================== -->
+<!--                    CONNECT WITH ME                -->
+<!-- ================================================== -->
 
 ## 🤝 Connect With Me
 
@@ -335,15 +336,23 @@ width="100%"
 <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
+<a href="https://x.com/SatwikSriv0008" target="_blank">
+<img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="https://www.facebook.com/share/1JWFSRz54Z/" target="_blank">
+<img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+</a>
+
 <a href="mailto:hksriv2@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </p>
 
-<!-- ====================================================== -->
-<!--                         FOOTER                         -->
-<!-- ====================================================== -->
+<!-- ================================================== -->
+<!--                       FOOTER                       -->
+<!-- ================================================== -->
 
 <h3 align="center">
 💡 "Great insights begin with great questions and meaningful data."
